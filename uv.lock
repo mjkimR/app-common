@@ -320,7 +320,7 @@ dev = [
 requires-dist = [
     { name = "aiobotocore", specifier = ">=3.1.1" },
     { name = "aiofiles", specifier = ">=25.1.0" },
-    { name = "devkit-advisory", git = "https://github.com/mjkimR/devkit?subdirectory=packages%2Fdevkit-advisory&rev=967d914477e5cb87033b7639a6838d3b45687277" },
+    { name = "devkit-advisory", git = "https://github.com/mjkimR/devkit?subdirectory=libs%2Fdevkit-advisory&rev=17d815e9802bff97506c66f22b3a27aeb8ff6aa2" },
     { name = "dotenv", specifier = ">=0.9.9" },
     { name = "loguru", specifier = ">=0.7.3" },
     { name = "pydantic", specifier = ">=2.11.1" },
@@ -398,7 +398,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "aiosqlite", marker = "extra == 'testing'", specifier = ">=0.21.0" },
-    { name = "devkit-advisory", git = "https://github.com/mjkimR/devkit?subdirectory=packages%2Fdevkit-advisory&rev=967d914477e5cb87033b7639a6838d3b45687277" },
+    { name = "devkit-advisory", git = "https://github.com/mjkimR/devkit?subdirectory=libs%2Fdevkit-advisory&rev=17d815e9802bff97506c66f22b3a27aeb8ff6aa2" },
     { name = "dotenv", specifier = ">=0.9.9" },
     { name = "fastapi", specifier = ">=0.115.12" },
     { name = "google-cloud-secret-manager", marker = "extra == 'secrets'", specifier = ">=2.24.0" },
@@ -437,7 +437,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "devkit-advisory", git = "https://github.com/mjkimR/devkit?subdirectory=packages%2Fdevkit-advisory&rev=967d914477e5cb87033b7639a6838d3b45687277" },
+    { name = "devkit-advisory", git = "https://github.com/mjkimR/devkit?subdirectory=libs%2Fdevkit-advisory&rev=17d815e9802bff97506c66f22b3a27aeb8ff6aa2" },
     { name = "fastmcp", specifier = ">=4.0.3,<5" },
     { name = "pydantic", specifier = ">=2.11.1" },
 ]
@@ -554,7 +554,7 @@ dev = [
 requires-dist = [
     { name = "app-layer-base", editable = "packages/base/app-layer-base" },
     { name = "app-vector-store", editable = "packages/adapters/app-vector-store" },
-    { name = "devkit-advisory", git = "https://github.com/mjkimR/devkit?subdirectory=packages%2Fdevkit-advisory&rev=967d914477e5cb87033b7639a6838d3b45687277" },
+    { name = "devkit-advisory", git = "https://github.com/mjkimR/devkit?subdirectory=libs%2Fdevkit-advisory&rev=17d815e9802bff97506c66f22b3a27aeb8ff6aa2" },
     { name = "fastembed", marker = "extra == 'fastembed'", specifier = ">=0.7.0" },
     { name = "pydantic", specifier = ">=2.11.1" },
     { name = "qdrant-client", specifier = ">=1.16.2" },
@@ -632,8 +632,8 @@ requires-dist = [
     { name = "app-prebuilt-auth", marker = "extra == 'env-spec'", editable = "packages/prebuilt/app-prebuilt-auth" },
     { name = "app-vector-store", marker = "extra == 'env-spec'", editable = "packages/adapters/app-vector-store" },
     { name = "click", specifier = ">=8.3.1" },
-    { name = "devkit-agt", git = "https://github.com/mjkimR/devkit?subdirectory=packages%2Fdevkit&rev=967d914477e5cb87033b7639a6838d3b45687277" },
-    { name = "devkit-dist", git = "https://github.com/mjkimR/devkit?subdirectory=packages%2Fdevkit-dist&rev=967d914477e5cb87033b7639a6838d3b45687277" },
+    { name = "devkit-agt", git = "https://github.com/mjkimR/devkit?subdirectory=packages%2Fdevkit-agt&rev=17d815e9802bff97506c66f22b3a27aeb8ff6aa2" },
+    { name = "devkit-dist", git = "https://github.com/mjkimR/devkit?subdirectory=packages%2Fdevkit-dist&rev=17d815e9802bff97506c66f22b3a27aeb8ff6aa2" },
     { name = "tomlkit", specifier = ">=0.13" },
 ]
 provides-extras = ["env-spec"]
@@ -1303,13 +1303,13 @@ wheels = [
 
 [[package]]
 name = "devkit-advisory"
-version = "0.1.6"
-source = { git = "https://github.com/mjkimR/devkit?subdirectory=packages%2Fdevkit-advisory&rev=967d914477e5cb87033b7639a6838d3b45687277#967d914477e5cb87033b7639a6838d3b45687277" }
+version = "0.2.0"
+source = { git = "https://github.com/mjkimR/devkit?subdirectory=libs%2Fdevkit-advisory&rev=17d815e9802bff97506c66f22b3a27aeb8ff6aa2#17d815e9802bff97506c66f22b3a27aeb8ff6aa2" }
 
 [[package]]
 name = "devkit-agt"
-version = "0.1.7"
-source = { git = "https://github.com/mjkimR/devkit?subdirectory=packages%2Fdevkit&rev=967d914477e5cb87033b7639a6838d3b45687277#967d914477e5cb87033b7639a6838d3b45687277" }
+version = "0.2.0"
+source = { git = "https://github.com/mjkimR/devkit?subdirectory=packages%2Fdevkit-agt&rev=17d815e9802bff97506c66f22b3a27aeb8ff6aa2#17d815e9802bff97506c66f22b3a27aeb8ff6aa2" }
 dependencies = [
     { name = "click" },
     { name = "devkit-advisory" },
@@ -1321,8 +1321,8 @@ dependencies = [
 
 [[package]]
 name = "devkit-cli"
-version = "0.1.6"
-source = { git = "https://github.com/mjkimR/devkit?subdirectory=packages%2Fdevkit-cli&rev=967d914477e5cb87033b7639a6838d3b45687277#967d914477e5cb87033b7639a6838d3b45687277" }
+version = "0.2.0"
+source = { git = "https://github.com/mjkimR/devkit?subdirectory=libs%2Fdevkit-cli&rev=17d815e9802bff97506c66f22b3a27aeb8ff6aa2#17d815e9802bff97506c66f22b3a27aeb8ff6aa2" }
 dependencies = [
     { name = "click" },
     { name = "devkit-advisory" },
@@ -1330,8 +1330,8 @@ dependencies = [
 
 [[package]]
 name = "devkit-core"
-version = "0.1.6"
-source = { git = "https://github.com/mjkimR/devkit?subdirectory=packages%2Fdevkit-core&rev=967d914477e5cb87033b7639a6838d3b45687277#967d914477e5cb87033b7639a6838d3b45687277" }
+version = "0.2.0"
+source = { git = "https://github.com/mjkimR/devkit?subdirectory=libs%2Fdevkit-core&rev=17d815e9802bff97506c66f22b3a27aeb8ff6aa2#17d815e9802bff97506c66f22b3a27aeb8ff6aa2" }
 dependencies = [
     { name = "devkit-advisory" },
     { name = "pyyaml" },
@@ -1339,8 +1339,8 @@ dependencies = [
 
 [[package]]
 name = "devkit-dist"
-version = "0.1.6"
-source = { git = "https://github.com/mjkimR/devkit?subdirectory=packages%2Fdevkit-dist&rev=967d914477e5cb87033b7639a6838d3b45687277#967d914477e5cb87033b7639a6838d3b45687277" }
+version = "0.2.0"
+source = { git = "https://github.com/mjkimR/devkit?subdirectory=packages%2Fdevkit-dist&rev=17d815e9802bff97506c66f22b3a27aeb8ff6aa2#17d815e9802bff97506c66f22b3a27aeb8ff6aa2" }
 dependencies = [
     { name = "click" },
     { name = "devkit-advisory" },

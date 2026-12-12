@@ -330,3 +330,38 @@ override-dependencies = [
 def test_override_urls_are_left_alone_when_app_common_pins_no_devkit():
     text = f'[tool.uv]\noverride-dependencies = ["devkit-agt @ git+https://github.com/mjkimR/devkit@{OLD}"]\n'
     assert rewrite_manifest(text, COMMIT, {}, declares_devkit=False)[0] == text
+
+
+def test_update_moves_devkit_sources_and_override_urls_between_layouts():
+    modern = {
+        "devkit-agt": {**DEVKIT, "subdirectory": "packages/devkit-agt", "rev": OLD},
+        "devkit-advisory": {**ADVISORY, "subdirectory": "libs/devkit-advisory", "rev": OLD},
+    }
+    text = f"""[tool.uv]
+override-dependencies = [
+    "devkit-agt @ git+{DEVKIT["git"]}@{DEVKIT["rev"]}#subdirectory=packages/devkit",
+    "devkit-advisory @ git+{DEVKIT["git"]}#rev={DEVKIT["rev"]}&subdirectory=packages/devkit-advisory",
+    "devkit-cli[x] @ git+{DEVKIT["git"]}@{DEVKIT["rev"]}#subdirectory=packages/devkit-cli ; python_version >= '3.12'",
+]
+
+[tool.uv.sources]
+{DEVKIT_SOURCE}
+{ADVISORY_SOURCE}
+devkit-core = {{git = "{DEVKIT["git"]}", subdirectory = "packages/devkit-core", rev = "{DEVKIT["rev"]}"}}
+devkit-catalog = {{git = "{DEVKIT["git"]}", subdirectory = "packages/devkit-catalog", rev = "{DEVKIT["rev"]}"}}
+devkit-viewer = {{git = "{DEVKIT["git"]}", subdirectory = "packages/devkit-viewer", rev = "{DEVKIT["rev"]}"}}
+"""
+    updated, _, changed = rewrite_manifest(text, COMMIT, modern, declares_devkit=False)
+    assert changed
+    uv = tomllib.loads(updated)["tool"]["uv"]
+    assert uv["sources"]["devkit-core"]["subdirectory"] == "libs/devkit-core"
+    assert uv["sources"]["devkit-catalog"]["subdirectory"] == "bundles/devkit-catalog"
+    assert uv["sources"]["devkit-viewer"]["subdirectory"] == "extensions/devkit-viewer"
+    assert uv["override-dependencies"] == [
+        f"devkit-agt @ git+{DEVKIT['git']}@{OLD}#subdirectory=packages/devkit-agt",
+        f"devkit-advisory @ git+{DEVKIT['git']}#rev={OLD}&subdirectory=libs/devkit-advisory",
+        f"devkit-cli[x] @ git+{DEVKIT['git']}@{OLD}#subdirectory=libs/devkit-cli ; python_version >= '3.12'",
+    ]
+    assert rewrite_manifest(updated, COMMIT, modern, declares_devkit=False) == (updated, 0, False)
+    restored, _, _ = rewrite_manifest(updated, COMMIT, devkit_pins(COMMIT, fetch), declares_devkit=False)
+    assert tomllib.loads(restored) == tomllib.loads(text)

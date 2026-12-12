@@ -148,6 +148,16 @@ The verification recipes run each tool through `devkit run`, which prints a boun
 and keeps the complete output in a log file. `just test <path>...` runs only the packages
 that contain the given paths. Contribution rules and test selection are in [AGENTS.md](AGENTS.md).
 
+## Migrating to devkit 0.2.0
+
+This revision pins devkit 0.2.0. The updated `devkit app update` moves Git subdirectories
+along with revisions. Older app-tools versions only change revisions for extra devkit
+sources and override URLs. For that first upgrade, update their `subdirectory` values
+before locking. Use `packages/devkit-agt` for the harness, `libs/` for advisory, core
+and CLI, `bundles/` for catalog and starter, and `extensions/` for viewer. Keep each
+package's full distribution name under its directory. Allow 0.2.0 in any direct
+version constraints, then run `uv lock`, `uv sync` and `uv run devkit sync`.
+
 ## Releases
 
 Packages are Git dependencies, not PyPI releases. Use one repository version across

@@ -338,14 +338,6 @@
     },
     {
       "bundle": "devkit",
-      "id": "resource-kinds",
-      "kind": "instruction",
-      "paths": [
-        ".devkit/managed/devkit/instructions/resource-kinds.md"
-      ]
-    },
-    {
-      "bundle": "devkit",
       "id": "in-repo-bundle",
       "kind": "instruction",
       "paths": [
@@ -354,21 +346,13 @@
     },
     {
       "bundle": "devkit",
+      "entrypoints": [
+        ".devkit/managed/devkit/playbooks/content-snapshot/SKILL.md"
+      ],
       "id": "content-snapshot",
-      "kind": "instruction",
+      "kind": "playbook",
       "paths": [
-        ".devkit/managed/devkit/instructions/content-snapshot.md"
-      ]
-    },
-    {
-      "bundle": "devkit",
-      "id": "role-worker",
-      "kind": "subagent",
-      "paths": [
-        ".agents/agents/role-worker.md",
-        ".claude/agents/role-worker.md",
-        ".codex/agents/role-worker.toml",
-        ".devkit/managed/devkit/subagents/role-worker.md"
+        ".devkit/managed/devkit/playbooks/content-snapshot/SKILL.md"
       ]
     },
     {
@@ -396,15 +380,10 @@
       ]
     }
   ],
-  "execution_environment": "local",
   "files": {
-    ".agents/agents/role-worker.md": {
-      "mode": 420,
-      "sha256": "efb07b23ff58c0d3eae2c817d586c7f9c028dd22bc6e48508aee86d53ec863ea"
-    },
     ".agents/skills/app-common-contributor/SKILL.md": {
       "mode": 420,
-      "sha256": "0d90ff68537b1c433672fa13fc41bb0e34c0a238b45e88db8bfa03bb8e4ed7b9"
+      "sha256": "a0b2d2eb2667124204495a0cf3252711efe21d16a13f1fe7b2339bcaa591a92f"
     },
     ".agents/skills/app-common/SKILL.md": {
       "mode": 420,
@@ -566,13 +545,9 @@
       "mode": 420,
       "sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94"
     },
-    ".claude/agents/role-worker.md": {
-      "mode": 420,
-      "sha256": "10a5caf953cd798aea5a785ab6df90785c159937a81e1d8313ba16cf7a2db6c2"
-    },
     ".claude/skills/app-common-contributor/SKILL.md": {
       "mode": 420,
-      "sha256": "0d90ff68537b1c433672fa13fc41bb0e34c0a238b45e88db8bfa03bb8e4ed7b9"
+      "sha256": "a0b2d2eb2667124204495a0cf3252711efe21d16a13f1fe7b2339bcaa591a92f"
     },
     ".claude/skills/app-common/SKILL.md": {
       "mode": 420,
@@ -730,10 +705,6 @@
       "mode": 420,
       "sha256": "79f9b8037a7e920858807ebbfc1a38231c2e85f5cd41636ac22bdf306b29f421"
     },
-    ".codex/agents/role-worker.toml": {
-      "mode": 420,
-      "sha256": "d9461b3a4362090085369266e2b49190094b65fa6df68788088e1559bd325aaf"
-    },
     ".devkit/managed/_devkit/skills/devkit-playbook/SKILL.md": {
       "mode": 420,
       "sha256": "a5a4479c7ff30b5d99f6d49e086a7032622cac9f9aa3769ba9faea5b6b649d6e"
@@ -744,7 +715,7 @@
     },
     ".devkit/managed/advisory/bundle.toml": {
       "mode": 420,
-      "sha256": "ee8ae11ec869a0ae623c1d5bd62cb0bafc5c17b79cad09c10f905cdfb829c027"
+      "sha256": "3444319d8fadf7325985afe2b807971fa64482c9deb6470a89a829940ed7c415"
     },
     ".devkit/managed/advisory/instructions/agent-advisory-python.md": {
       "mode": 420,
@@ -772,7 +743,7 @@
     },
     ".devkit/managed/advisory/rules/unique_code/tests/test_rule.py": {
       "mode": 420,
-      "sha256": "c929c0eb34d33804f9193b42cae41a21bf9c52f1e72ab6169ce4ec9b64ee36d7"
+      "sha256": "2942bb55f707dcd7230e06b9b210278fd055f98293288c0fa6deea9ba8a7959b"
     },
     ".devkit/managed/app-common-dev/bundle.toml": {
       "mode": 420,
@@ -780,7 +751,7 @@
     },
     ".devkit/managed/app-common-dev/skills/app-common-contributor/SKILL.md": {
       "mode": 420,
-      "sha256": "0d90ff68537b1c433672fa13fc41bb0e34c0a238b45e88db8bfa03bb8e4ed7b9"
+      "sha256": "a0b2d2eb2667124204495a0cf3252711efe21d16a13f1fe7b2339bcaa591a92f"
     },
     ".devkit/managed/app-common/bundle.toml": {
       "mode": 420,
@@ -1128,31 +1099,23 @@
     },
     ".devkit/managed/devkit/AGENTS.md": {
       "mode": 420,
-      "sha256": "c9f8983ef04dd818e4c39320dbd10b8efadf50578dcc6c52c45829d93e34b259"
+      "sha256": "08f37c57155f5f76e8e7c1cc84323291fc19083643ad675b10f1a454f1e98dcf"
     },
     ".devkit/managed/devkit/bundle.toml": {
       "mode": 420,
-      "sha256": "93b3a62ace758ff773f3458d12b509813bcb77136bd1c055af6f54816423bf98"
+      "sha256": "38dc00c40f013508c40635dd3cb2053868fc847344b4cf9491679cebbfcbc5ff"
     },
     ".devkit/managed/devkit/instructions/consumption.md": {
       "mode": 420,
-      "sha256": "d63d63ab2efa46db076d413a2129de5e5d52fb0d2e551019cccd085ae2a390d5"
-    },
-    ".devkit/managed/devkit/instructions/content-snapshot.md": {
-      "mode": 420,
-      "sha256": "8e4dff665e502f144fe57cbd75d1a49e37ab1a5367fcc5b9741ad36a542ab94d"
+      "sha256": "7878bf70c1dc4b08bb3f2f83700bc6eebce95f7a896e79c033bf596b63632bf2"
     },
     ".devkit/managed/devkit/instructions/in-repo-bundle.md": {
       "mode": 420,
-      "sha256": "8aea2ea1750d7f9f3bbdbee9caa3094a57462cbd6a9023d1a1d0532c2eb4c90d"
+      "sha256": "55c9d719134ad59614afb5161ebd17d71f96f9a1740f7a021b5048484c686cc5"
     },
-    ".devkit/managed/devkit/instructions/resource-kinds.md": {
+    ".devkit/managed/devkit/playbooks/content-snapshot/SKILL.md": {
       "mode": 420,
-      "sha256": "dc4f2df707e983d1653b97339e5dfc1a3039d61b3dd87b8d29563b4a5d9f4a44"
-    },
-    ".devkit/managed/devkit/subagents/role-worker.md": {
-      "mode": 420,
-      "sha256": "bfdf670ded22794ac550b94e25c3f2b76c96bc7b97a2823b998380f35c37ab6b"
+      "sha256": "31a69ae4eeffd3e6ce6f4e504e209cd9f54c93e959745e218bfbeafb458a3c4a"
     },
     ".devkit/managed/harness/AGENTS.md": {
       "mode": 420,
@@ -1160,7 +1123,7 @@
     },
     ".devkit/managed/harness/bundle.toml": {
       "mode": 420,
-      "sha256": "8bada5b3b8a032858893f3728e28bf28962a547dbefcc5bee43f24f181ddebab"
+      "sha256": "cc7330dce22c4a49e59c078ddbcfcadb4818723b5ec7634213c08cf1506edbc3"
     },
     ".devkit/managed/harness/instructions/devkit-run.md": {
       "mode": 420,
@@ -1172,16 +1135,16 @@
     },
     ".devkit/managed/harness/instructions/harness-consumption.md": {
       "mode": 420,
-      "sha256": "93c7c006f18f6938c24c508def8ad2f08b35eaf129d23873d261612700319700"
+      "sha256": "243c87bfe16ae05a6591637d18ac9c04e9cfe01aec82a1cf8e9d14b89bdea5bd"
     }
   },
-  "guidance_block": "6201a7e44529f950902a4eee6668e60a15e75d47935d28a965bb0713b738c135",
+  "guidance_block": "af5525eda7b434026adc19853c164b02d8501cad2fad7ff422beeb3609984f12",
   "packages": [
     {
       "bundle": "advisory",
-      "bundle_version": "0.1.6",
+      "bundle_version": "0.2.0",
       "package": "devkit-dist",
-      "package_version": "0.1.6"
+      "package_version": "0.2.0"
     },
     {
       "bundle": "app-common",
@@ -1197,15 +1160,15 @@
     },
     {
       "bundle": "devkit",
-      "bundle_version": "0.1.6",
+      "bundle_version": "0.2.0",
       "package": "devkit-dist",
-      "package_version": "0.1.6"
+      "package_version": "0.2.0"
     },
     {
       "bundle": "harness",
-      "bundle_version": "0.1.6",
+      "bundle_version": "0.2.0",
       "package": "devkit-agt",
-      "package_version": "0.1.7"
+      "package_version": "0.2.0"
     }
   ],
   "schema": 1,
@@ -1236,6 +1199,6 @@
   },
   "tool": {
     "package": "devkit-dist",
-    "version": "0.1.6"
+    "version": "0.2.0"
   }
 }

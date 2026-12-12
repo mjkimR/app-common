@@ -32,6 +32,7 @@ GIT_REQUIREMENT = re.compile(
     r"(?P<repo>[^@#\s;]+)(?:@(?P<ref>[^#\s;]+))?(?P<fragment>#[^\s;]*)?(?P<tail>.*)",
     re.DOTALL,
 )
+FRAGMENT_SUBDIR = re.compile(r"((?:^#|&)subdirectory=)[^&]*")
 FRAGMENT_REV = re.compile(r"((?:^#|&)rev=)[^&]*")
 # The harness, advisory library and distribution API app-tools imports are pinned
 # by app-common at one devkit revision.
@@ -141,6 +142,24 @@ def _source_ref(source: dict[str, Any]) -> str | None:
     return next((str(source[key]) for key in REF_KEYS if key in source), None)
 
 
+def _sibling_subdirectory(name: str, anchor: dict[str, Any] | None) -> str | None:
+    """The harness path identifies the layout of sibling packages moved in devkit 0.2."""
+    roots = {
+        "devkit-core": "libs",
+        "devkit-cli": "libs",
+        "devkit-catalog": "bundles",
+        "devkit-starter": "bundles",
+        "devkit-viewer": "extensions",
+    }
+    if not anchor or name not in roots:
+        return None
+    if anchor.get("subdirectory") == "packages/devkit-agt":
+        return f"{roots[name]}/{name}"
+    if anchor.get("subdirectory") == "packages/devkit":
+        return f"packages/{name}"
+    return None
+
+
 def _pin_override(spec: str, pins: dict[str, dict[str, Any]], anchor: dict[str, Any] | None) -> str:
     """``spec`` with the ref of a devkit direct URL set to its pin; any other requirement as it is.
 
@@ -160,6 +179,9 @@ def _pin_override(spec: str, pins: dict[str, dict[str, Any]], anchor: dict[str, 
     fragment = match["fragment"] or ""
     if ref is None:
         return spec
+    subdirectory = source.get("subdirectory") if name in pins else _sibling_subdirectory(name, anchor)
+    if subdirectory:
+        fragment = FRAGMENT_SUBDIR.sub(lambda found: f"{found[1]}{subdirectory}", fragment)
     if match["ref"] is not None:
         return f"{match['head']}{match['repo']}@{ref}{fragment}{match['tail']}"
     if FRAGMENT_REV.search(fragment):
@@ -198,7 +220,7 @@ def rewrite_manifest(
     pins = dict(pins)
     anchor = pins.get("devkit-agt")
     if anchor is not None and sources is not None:
-        # Consumers can also select core, CLI, spec, catalog or MCP from the same
+        # Consumers can also select core, CLI, spec, catalog or viewer from the same
         # repository. Their exact-version dependencies must share the harness ref.
         for name, source in sources.items():
             if (
@@ -210,6 +232,8 @@ def rewrite_manifest(
                 continue
             aligned = {key: value for key, value in source.items() if key not in REF_KEYS}
             aligned["git"] = anchor["git"]
+            if subdirectory := _sibling_subdirectory(name, anchor):
+                aligned["subdirectory"] = subdirectory
             aligned.update({key: anchor[key] for key in REF_KEYS if key in anchor})
             pins[name] = aligned
     devkit = False
