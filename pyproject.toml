@@ -20,9 +20,9 @@ members = [
 # one devkit commit; consumers declare the same sources and rev in their own [tool.uv.sources]
 # (`devkit app update` keeps them in step with app-common).
 [tool.uv.sources]
-devkit-agt = { git = "https://github.com/mjkimR/devkit", subdirectory = "packages/devkit-agt", rev = "17d815e9802bff97506c66f22b3a27aeb8ff6aa2" }
-devkit-dist = { git = "https://github.com/mjkimR/devkit", subdirectory = "packages/devkit-dist", rev = "17d815e9802bff97506c66f22b3a27aeb8ff6aa2" }
-devkit-advisory = { git = "https://github.com/mjkimR/devkit", subdirectory = "libs/devkit-advisory", rev = "17d815e9802bff97506c66f22b3a27aeb8ff6aa2" }
+devkit-agt = { git = "https://github.com/mjkimR/devkit", subdirectory = "packages/devkit-agt", rev = "6ec6afc090dca2515bc20ecbd44ddf8385fea975" }
+devkit-dist = { git = "https://github.com/mjkimR/devkit", subdirectory = "packages/devkit-dist", rev = "6ec6afc090dca2515bc20ecbd44ddf8385fea975" }
+devkit-advisory = { git = "https://github.com/mjkimR/devkit", subdirectory = "libs/devkit-advisory", rev = "6ec6afc090dca2515bc20ecbd44ddf8385fea975" }
 
 [tool.ruff]
 exclude = [".git", ".venv", "migrations"]

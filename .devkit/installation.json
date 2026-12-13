@@ -1144,7 +1144,7 @@
       "bundle": "advisory",
       "bundle_version": "0.2.0",
       "package": "devkit-dist",
-      "package_version": "0.2.0"
+      "package_version": "0.2.1"
     },
     {
       "bundle": "app-common",
@@ -1162,13 +1162,13 @@
       "bundle": "devkit",
       "bundle_version": "0.2.0",
       "package": "devkit-dist",
-      "package_version": "0.2.0"
+      "package_version": "0.2.1"
     },
     {
       "bundle": "harness",
       "bundle_version": "0.2.0",
       "package": "devkit-agt",
-      "package_version": "0.2.0"
+      "package_version": "0.2.1"
     }
   ],
   "schema": 1,
@@ -1199,6 +1199,6 @@
   },
   "tool": {
     "package": "devkit-dist",
-    "version": "0.2.0"
+    "version": "0.2.1"
   }
 }
