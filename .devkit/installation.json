@@ -356,6 +356,298 @@
       ]
     },
     {
+      "bundle": "docs",
+      "id": "contract-authoring",
+      "kind": "instruction",
+      "paths": [
+        ".devkit/managed/docs/instructions/contract-authoring.md"
+      ]
+    },
+    {
+      "bundle": "docs",
+      "id": "living-spec-writing",
+      "kind": "instruction",
+      "paths": [
+        ".devkit/managed/docs/instructions/living-spec-writing.md"
+      ]
+    },
+    {
+      "bundle": "docs",
+      "id": "document-writing",
+      "kind": "instruction",
+      "paths": [
+        ".devkit/managed/docs/instructions/document-writing.md"
+      ]
+    },
+    {
+      "bundle": "docs",
+      "id": "decision-writing",
+      "kind": "instruction",
+      "paths": [
+        ".devkit/managed/docs/instructions/decision-writing.md"
+      ]
+    },
+    {
+      "bundle": "docs",
+      "id": "capability-writing",
+      "kind": "instruction",
+      "paths": [
+        ".devkit/managed/docs/instructions/capability-writing.md"
+      ]
+    },
+    {
+      "bundle": "docs",
+      "id": "usecase-writing",
+      "kind": "instruction",
+      "paths": [
+        ".devkit/managed/docs/instructions/usecase-writing.md"
+      ]
+    },
+    {
+      "bundle": "docs",
+      "id": "ux-writing",
+      "kind": "instruction",
+      "paths": [
+        ".devkit/managed/docs/instructions/ux-writing.md"
+      ]
+    },
+    {
+      "bundle": "docs",
+      "id": "architecture-writing",
+      "kind": "instruction",
+      "paths": [
+        ".devkit/managed/docs/instructions/architecture-writing.md"
+      ]
+    },
+    {
+      "bundle": "docs",
+      "id": "document-reference",
+      "kind": "rule",
+      "paths": [
+        ".devkit/managed/docs/rules/document_reference/guide.md",
+        ".devkit/managed/docs/rules/document_reference/rule.py",
+        ".devkit/managed/docs/rules/document_reference/tests/test_rule.py"
+      ]
+    },
+    {
+      "bundle": "docs",
+      "id": "capability-rule-ids",
+      "kind": "rule",
+      "paths": [
+        ".devkit/managed/docs/rules/capability_rule_ids/guide.md",
+        ".devkit/managed/docs/rules/capability_rule_ids/rule.py",
+        ".devkit/managed/docs/rules/capability_rule_ids/tests/test_rule.py"
+      ]
+    },
+    {
+      "bundle": "docs",
+      "id": "decision-supersession",
+      "kind": "rule",
+      "paths": [
+        ".devkit/managed/docs/rules/decision_supersession/guide.md",
+        ".devkit/managed/docs/rules/decision_supersession/rule.py",
+        ".devkit/managed/docs/rules/decision_supersession/tests/test_rule.py"
+      ]
+    },
+    {
+      "bundle": "docs",
+      "id": "id-convention",
+      "kind": "rule",
+      "paths": [
+        ".devkit/managed/docs/rules/id_convention/guide.md",
+        ".devkit/managed/docs/rules/id_convention/rule.py",
+        ".devkit/managed/docs/rules/id_convention/tests/test_rule.py"
+      ]
+    },
+    {
+      "bundle": "docs",
+      "id": "spec-format",
+      "kind": "rule",
+      "paths": [
+        ".devkit/managed/docs/rules/spec_format/guide.md",
+        ".devkit/managed/docs/rules/spec_format/rule.py",
+        ".devkit/managed/docs/rules/spec_format/tests/test_rule.py"
+      ]
+    },
+    {
+      "bundle": "docs",
+      "id": "traceability-link",
+      "kind": "rule",
+      "paths": [
+        ".devkit/managed/docs/rules/traceability_link/guide.md",
+        ".devkit/managed/docs/rules/traceability_link/rule.py",
+        ".devkit/managed/docs/rules/traceability_link/tests/test_rule.py"
+      ]
+    },
+    {
+      "bundle": "docs",
+      "id": "code-entrypoints",
+      "kind": "rule",
+      "paths": [
+        ".devkit/managed/docs/rules/code_entrypoints/guide.md",
+        ".devkit/managed/docs/rules/code_entrypoints/rule.py",
+        ".devkit/managed/docs/rules/code_entrypoints/tests/test_rule.py"
+      ]
+    },
+    {
+      "bundle": "docs",
+      "id": "document-summary",
+      "kind": "rule",
+      "paths": [
+        ".devkit/managed/docs/rules/document_summary/guide.md",
+        ".devkit/managed/docs/rules/document_summary/rule.py",
+        ".devkit/managed/docs/rules/document_summary/tests/test_rule.py"
+      ]
+    },
+    {
+      "bundle": "docs",
+      "id": "steering-documents",
+      "kind": "rule",
+      "paths": [
+        ".devkit/managed/docs/rules/steering_documents/guide.md",
+        ".devkit/managed/docs/rules/steering_documents/rule.py",
+        ".devkit/managed/docs/rules/steering_documents/tests/test_rule.py"
+      ]
+    },
+    {
+      "bundle": "docs",
+      "id": "ux-links",
+      "kind": "rule",
+      "paths": [
+        ".devkit/managed/docs/rules/ux_links/guide.md",
+        ".devkit/managed/docs/rules/ux_links/rule.py",
+        ".devkit/managed/docs/rules/ux_links/tests/test_rule.py"
+      ]
+    },
+    {
+      "bundle": "docs",
+      "id": "ux-coverage",
+      "kind": "rule",
+      "paths": [
+        ".devkit/managed/docs/rules/ux_coverage/guide.md",
+        ".devkit/managed/docs/rules/ux_coverage/rule.py",
+        ".devkit/managed/docs/rules/ux_coverage/tests/test_rule.py"
+      ]
+    },
+    {
+      "bundle": "docs",
+      "id": "templates",
+      "kind": "document",
+      "paths": [
+        ".devkit/managed/docs/templates/capability.md",
+        ".devkit/managed/docs/templates/decision.md",
+        ".devkit/managed/docs/templates/design.md",
+        ".devkit/managed/docs/templates/domain.md",
+        ".devkit/managed/docs/templates/milestone.md",
+        ".devkit/managed/docs/templates/operations.md",
+        ".devkit/managed/docs/templates/reference.md",
+        ".devkit/managed/docs/templates/usecase.md",
+        ".devkit/managed/docs/templates/ux.md"
+      ]
+    },
+    {
+      "bundle": "docs",
+      "id": "docs-pointer",
+      "kind": "guidance",
+      "paths": [
+        ".devkit/managed/docs/guidance/docs-pointer.md"
+      ]
+    },
+    {
+      "bundle": "docs",
+      "id": "design-writing",
+      "kind": "instruction",
+      "paths": [
+        ".devkit/managed/docs/instructions/design-writing.md"
+      ]
+    },
+    {
+      "bundle": "docs",
+      "id": "domain-writing",
+      "kind": "instruction",
+      "paths": [
+        ".devkit/managed/docs/instructions/domain-writing.md"
+      ]
+    },
+    {
+      "bundle": "docs",
+      "id": "operations-writing",
+      "kind": "instruction",
+      "paths": [
+        ".devkit/managed/docs/instructions/operations-writing.md"
+      ]
+    },
+    {
+      "bundle": "docs",
+      "id": "roles",
+      "kind": "document",
+      "paths": [
+        ".devkit/managed/docs/roles/doc-writer.md"
+      ]
+    },
+    {
+      "bundle": "essential",
+      "id": "role-worker",
+      "kind": "subagent",
+      "paths": [
+        ".agents/agents/role-worker.md",
+        ".claude/agents/role-worker.md",
+        ".codex/agents/role-worker.toml",
+        ".devkit/managed/essential/subagents/role-worker.md"
+      ]
+    },
+    {
+      "bundle": "essential",
+      "id": "scout",
+      "kind": "subagent",
+      "paths": [
+        ".agents/agents/scout.md",
+        ".claude/agents/scout.md",
+        ".codex/agents/scout.toml",
+        ".devkit/managed/essential/subagents/scout.md"
+      ]
+    },
+    {
+      "bundle": "essential",
+      "id": "reviewer",
+      "kind": "subagent",
+      "paths": [
+        ".agents/agents/reviewer.md",
+        ".claude/agents/reviewer.md",
+        ".codex/agents/reviewer.toml",
+        ".devkit/managed/essential/subagents/reviewer.md"
+      ]
+    },
+    {
+      "bundle": "essential",
+      "id": "implementer",
+      "kind": "subagent",
+      "paths": [
+        ".agents/agents/implementer.md",
+        ".claude/agents/implementer.md",
+        ".codex/agents/implementer.toml",
+        ".devkit/managed/essential/subagents/implementer.md"
+      ]
+    },
+    {
+      "bundle": "essential",
+      "id": "moonshot",
+      "kind": "subagent",
+      "paths": [
+        ".claude/agents/moonshot.md",
+        ".codex/agents/moonshot.toml",
+        ".devkit/managed/essential/subagents/moonshot.md"
+      ]
+    },
+    {
+      "bundle": "essential",
+      "id": "orchestration",
+      "kind": "document",
+      "paths": [
+        ".devkit/managed/essential/orchestration.md"
+      ]
+    },
+    {
       "bundle": "harness",
       "id": "harness-consumption",
       "kind": "instruction",
@@ -381,6 +673,22 @@
     }
   ],
   "files": {
+    ".agents/agents/implementer.md": {
+      "mode": 420,
+      "sha256": "bff8ca431b6364a897ccf55e0555bff45fbce83fa1d11b5983c6e5b982239be6"
+    },
+    ".agents/agents/reviewer.md": {
+      "mode": 420,
+      "sha256": "b7f06d85fce274062a2e0f41b34ca4638a67132adf4af658e033c2b1469385b1"
+    },
+    ".agents/agents/role-worker.md": {
+      "mode": 420,
+      "sha256": "868aa550f0c7b9328c7e72221f3d94e766c32dec3029a585cb4cee486e13a77a"
+    },
+    ".agents/agents/scout.md": {
+      "mode": 420,
+      "sha256": "9f7beabfc41968656f091ef6a86b8d117c0de07fe01869df1d5bd6bdf18059cf"
+    },
     ".agents/skills/app-common-contributor/SKILL.md": {
       "mode": 420,
       "sha256": "a0b2d2eb2667124204495a0cf3252711efe21d16a13f1fe7b2339bcaa591a92f"
@@ -545,6 +853,26 @@
       "mode": 420,
       "sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94"
     },
+    ".claude/agents/implementer.md": {
+      "mode": 420,
+      "sha256": "077b1bf540aca2674b53941aec82ad54fe69a9e738f081663e96e048de44e7c6"
+    },
+    ".claude/agents/moonshot.md": {
+      "mode": 420,
+      "sha256": "3b7eabd59f8fe1bf0ad39e5249cb47fb1728f981cf8023429b7609320429de90"
+    },
+    ".claude/agents/reviewer.md": {
+      "mode": 420,
+      "sha256": "1a7e0b3b769cc6894c88143fc4de6e8ea68d4c176f256d88c53523fac857498f"
+    },
+    ".claude/agents/role-worker.md": {
+      "mode": 420,
+      "sha256": "08d23d424e9421a9090c4fd7866518d2d9b6fcadcc797ea938802dca23923606"
+    },
+    ".claude/agents/scout.md": {
+      "mode": 420,
+      "sha256": "e7ca1fb26fa18f991845df06c96ae293e0b01a33051078311d403356589f7b6c"
+    },
     ".claude/skills/app-common-contributor/SKILL.md": {
       "mode": 420,
       "sha256": "a0b2d2eb2667124204495a0cf3252711efe21d16a13f1fe7b2339bcaa591a92f"
@@ -704,6 +1032,26 @@
     ".claude/skills/devkit-playbook/SKILL.md": {
       "mode": 420,
       "sha256": "79f9b8037a7e920858807ebbfc1a38231c2e85f5cd41636ac22bdf306b29f421"
+    },
+    ".codex/agents/implementer.toml": {
+      "mode": 420,
+      "sha256": "92a425c81aba16f54fdcfc8ceaaac1a269631c622be89e9b996442cda9919a43"
+    },
+    ".codex/agents/moonshot.toml": {
+      "mode": 420,
+      "sha256": "0a7222327c75c538537603558b30131b7de5671962e2d2f70458b456593b6879"
+    },
+    ".codex/agents/reviewer.toml": {
+      "mode": 420,
+      "sha256": "1e265df5a6aea89f0af7f8901010b06c0930e2aecf25c358231687474d28bcc3"
+    },
+    ".codex/agents/role-worker.toml": {
+      "mode": 420,
+      "sha256": "7582aedbbab8024fff50ec82e8a20ce1f6322aac9b7873dee0e0652b1db6daa7"
+    },
+    ".codex/agents/scout.toml": {
+      "mode": 420,
+      "sha256": "8b36e9044a1aae5a7b1b3898d29e16ba0a6e73463beddb974842933b0c10446c"
     },
     ".devkit/managed/_devkit/skills/devkit-playbook/SKILL.md": {
       "mode": 420,
@@ -1117,6 +1465,262 @@
       "mode": 420,
       "sha256": "31a69ae4eeffd3e6ce6f4e504e209cd9f54c93e959745e218bfbeafb458a3c4a"
     },
+    ".devkit/managed/docs/AGENTS.md": {
+      "mode": 420,
+      "sha256": "468886127fa57272b8bc141550616ade2a846cdfe0b40870f0b92bda7406ec14"
+    },
+    ".devkit/managed/docs/bundle.toml": {
+      "mode": 420,
+      "sha256": "4f8fb91c308f95b5653ad44b7443adfd1f3b4397b3e81910e18d01308d0254bc"
+    },
+    ".devkit/managed/docs/guidance/docs-pointer.md": {
+      "mode": 420,
+      "sha256": "edd58119efbb1ebfc41555ba78d1aeae24e6918e4add6dade46cc1a0feaa8342"
+    },
+    ".devkit/managed/docs/instructions/architecture-writing.md": {
+      "mode": 420,
+      "sha256": "f677ed69bf89b2816b8596378f418f4620e4feef49fc26f0d49a02cdcb7227e5"
+    },
+    ".devkit/managed/docs/instructions/capability-writing.md": {
+      "mode": 420,
+      "sha256": "dc032781475a720f62ccdd9774ea2a6c36e97294559ec4d1b7d52adf1f4c6716"
+    },
+    ".devkit/managed/docs/instructions/contract-authoring.md": {
+      "mode": 420,
+      "sha256": "bd68277fd13ac247b4463763043d716ea941a0a51e6235532c0cff0628b11dba"
+    },
+    ".devkit/managed/docs/instructions/decision-writing.md": {
+      "mode": 420,
+      "sha256": "2895effb71feebed4afb192053f4f77504a53d660e4570711e9f88d5e7bf2f89"
+    },
+    ".devkit/managed/docs/instructions/design-writing.md": {
+      "mode": 420,
+      "sha256": "4ceb2cebaaf2ba56f8f75756b82d3e4c015ddffbdfbdf17bd514e69aa2a12ec7"
+    },
+    ".devkit/managed/docs/instructions/document-writing.md": {
+      "mode": 420,
+      "sha256": "9479cd26d56f2b472ad281cc0d34a9c05709c074152254d7fe05b1ee18cc9e15"
+    },
+    ".devkit/managed/docs/instructions/domain-writing.md": {
+      "mode": 420,
+      "sha256": "6c413e70f78b4846db9e4836183ff85a1fc52d07f11fac789d0e5fd11d0402f3"
+    },
+    ".devkit/managed/docs/instructions/living-spec-writing.md": {
+      "mode": 420,
+      "sha256": "a9841030eb3731bd1188fac729bf0766d9f3e7636e96f8ee5de3ee22fe3ae725"
+    },
+    ".devkit/managed/docs/instructions/operations-writing.md": {
+      "mode": 420,
+      "sha256": "26d4d551d8b5edf3ede925aa538674cf41bcea02f290bba7fe090039d794c305"
+    },
+    ".devkit/managed/docs/instructions/usecase-writing.md": {
+      "mode": 420,
+      "sha256": "939cb9a7edbef7d27b7231391b6de49be1274354241f027853811edcd5d4adc8"
+    },
+    ".devkit/managed/docs/instructions/ux-writing.md": {
+      "mode": 420,
+      "sha256": "0366fa533030d746754bc20754e2c902bb6a3a59053900bee7398b0fa528079b"
+    },
+    ".devkit/managed/docs/roles/doc-writer.md": {
+      "mode": 420,
+      "sha256": "7c8c1e441b9d6cd9d1df7d6c53e355b7160a585b6a92ff14bb203f36fde1814e"
+    },
+    ".devkit/managed/docs/rules/capability_rule_ids/guide.md": {
+      "mode": 420,
+      "sha256": "2078c515fd2e3d277d3550b5289e74791895075992e8dcdf252e9544ba326f6e"
+    },
+    ".devkit/managed/docs/rules/capability_rule_ids/rule.py": {
+      "mode": 420,
+      "sha256": "8576e6ad64c6e9c0a2f88ad187eb800d35cdadd3ab7f758baeffaed50a67f2b4"
+    },
+    ".devkit/managed/docs/rules/capability_rule_ids/tests/test_rule.py": {
+      "mode": 420,
+      "sha256": "42fb71d992a3e2491f1d38b87c61f4bb7909dbc2b0332c4de378bf27859cdf80"
+    },
+    ".devkit/managed/docs/rules/code_entrypoints/guide.md": {
+      "mode": 420,
+      "sha256": "1b30a17de1189390f843e1c3a23e3cbba055a812b4fec7372d3fa98e6b915095"
+    },
+    ".devkit/managed/docs/rules/code_entrypoints/rule.py": {
+      "mode": 420,
+      "sha256": "efadba7b218e01919ca8cf5a2a64ce6960894aebc14687430098381104350995"
+    },
+    ".devkit/managed/docs/rules/code_entrypoints/tests/test_rule.py": {
+      "mode": 420,
+      "sha256": "b1e102d1bb7bdfdbc048b8140edbd82970898b91181b15d4014d4f549290bfde"
+    },
+    ".devkit/managed/docs/rules/decision_supersession/guide.md": {
+      "mode": 420,
+      "sha256": "3178d6d03605730379e2e3b6b2a2a8aa6a3fa6926eb00409680524d11002e736"
+    },
+    ".devkit/managed/docs/rules/decision_supersession/rule.py": {
+      "mode": 420,
+      "sha256": "14b986119ed87d2eff9ae29765ae106dc076e8aa610914f4938661f7196b3665"
+    },
+    ".devkit/managed/docs/rules/decision_supersession/tests/test_rule.py": {
+      "mode": 420,
+      "sha256": "f714f5b05b3440172aec70b07169e634435e30c83f2a2f3d29c769e7570f3b42"
+    },
+    ".devkit/managed/docs/rules/document_reference/guide.md": {
+      "mode": 420,
+      "sha256": "5e44b650597a9569f6fd1e947c1e13083e00db03ece87b29b71b8ab2333dd4d3"
+    },
+    ".devkit/managed/docs/rules/document_reference/rule.py": {
+      "mode": 420,
+      "sha256": "c892f109bd33502c2f5cef8abe2bd5cfd40d87d84e7efeab864ba05f377ccb21"
+    },
+    ".devkit/managed/docs/rules/document_reference/tests/test_rule.py": {
+      "mode": 420,
+      "sha256": "c7d2e975eeee728cebc76432303010f3905746028fcd9e07983f30ad29cbbf6c"
+    },
+    ".devkit/managed/docs/rules/document_summary/guide.md": {
+      "mode": 420,
+      "sha256": "9b384c8ee82a021adc3d0535c4be771a0331a7dbf0354a5d4a7133270d930287"
+    },
+    ".devkit/managed/docs/rules/document_summary/rule.py": {
+      "mode": 420,
+      "sha256": "064de8f969a6feec2a95986ce6563ccff6246ab26e69319dd56dab687be6d7ba"
+    },
+    ".devkit/managed/docs/rules/document_summary/tests/test_rule.py": {
+      "mode": 420,
+      "sha256": "a01ba2a01b9a5e253a27ea534458226b77689771520b49d844265a32d71ff8a7"
+    },
+    ".devkit/managed/docs/rules/id_convention/guide.md": {
+      "mode": 420,
+      "sha256": "0260025a44c7e92e9596af9a767dd550e5235c648ac11fbb1bc1ca5fc7332781"
+    },
+    ".devkit/managed/docs/rules/id_convention/rule.py": {
+      "mode": 420,
+      "sha256": "84a0967a9f1cd804aa75638f168cd8efd01b20cd87f2b65808ad9c0ed4c8c40a"
+    },
+    ".devkit/managed/docs/rules/id_convention/tests/test_rule.py": {
+      "mode": 420,
+      "sha256": "8fa3665403b623fc2819aa2152ab71a61f16b1b8740dae1e9135d9a2a0455b60"
+    },
+    ".devkit/managed/docs/rules/spec_format/guide.md": {
+      "mode": 420,
+      "sha256": "aeb24b4488abbaadd0839556682a5a885f65ad8ba76bb6911945d6d9a1cbc7dc"
+    },
+    ".devkit/managed/docs/rules/spec_format/rule.py": {
+      "mode": 420,
+      "sha256": "585384416faddad6b954fea0ac4621c5f40b60cf95a8abd0bbae790003a1cf1b"
+    },
+    ".devkit/managed/docs/rules/spec_format/tests/test_rule.py": {
+      "mode": 420,
+      "sha256": "ab86c42f0901b5d9e115f91366690c770e500e2f397849513738bca32fadf3c6"
+    },
+    ".devkit/managed/docs/rules/steering_documents/guide.md": {
+      "mode": 420,
+      "sha256": "93407943ab455cfca2d2e2f3c2810f16cf355fecf5156a91e06773f91c3d9e04"
+    },
+    ".devkit/managed/docs/rules/steering_documents/rule.py": {
+      "mode": 420,
+      "sha256": "b375a7ff80bf6adcb53845797a9c81615106190394aac875a1e77e421d9a4f47"
+    },
+    ".devkit/managed/docs/rules/steering_documents/tests/test_rule.py": {
+      "mode": 420,
+      "sha256": "71058d3d2557aaa23d7e3926a763071cd10357fc633969e1b9fc980d51f30056"
+    },
+    ".devkit/managed/docs/rules/traceability_link/guide.md": {
+      "mode": 420,
+      "sha256": "dd51c665303dfee51ca9fa7cd30d5be2f7c87828fe90a2f2dc3fd84c8b47153e"
+    },
+    ".devkit/managed/docs/rules/traceability_link/rule.py": {
+      "mode": 420,
+      "sha256": "59f38357baefde1d57298bf57cd607ce028840d5c4b86e9cb5094dfd0ede8e27"
+    },
+    ".devkit/managed/docs/rules/traceability_link/tests/test_rule.py": {
+      "mode": 420,
+      "sha256": "e5aab1a5a2e4de66f1de463872372da80393aae6bd0ca947a6c28ddaa13102f4"
+    },
+    ".devkit/managed/docs/rules/ux_coverage/guide.md": {
+      "mode": 420,
+      "sha256": "c6ea7d7118db4cb5e8a6e60233248212c77ffe3910472c763c7fbf8dbfad935e"
+    },
+    ".devkit/managed/docs/rules/ux_coverage/rule.py": {
+      "mode": 420,
+      "sha256": "b898c983d4222fedc6439b07ce99c8ad6fbd86476c59b2cd488e53fd8e03af05"
+    },
+    ".devkit/managed/docs/rules/ux_coverage/tests/test_rule.py": {
+      "mode": 420,
+      "sha256": "aa1319c5d1da03ca274af990c2835d4ba807a15010f1373cf8bfb897dd6c8319"
+    },
+    ".devkit/managed/docs/rules/ux_links/guide.md": {
+      "mode": 420,
+      "sha256": "6e42326b6991979d82e85cd3b142f10fab4aadc2f851ae707d0d9cea88445381"
+    },
+    ".devkit/managed/docs/rules/ux_links/rule.py": {
+      "mode": 420,
+      "sha256": "30f90df537c37e9f97275e440a9af6fb9c05177db0f0b9feac2fb3f0df3583d2"
+    },
+    ".devkit/managed/docs/rules/ux_links/tests/test_rule.py": {
+      "mode": 420,
+      "sha256": "f186dd9f9799a2be45387ae193916e17ecdd9c08894b593c9cb4a17a18f1ba61"
+    },
+    ".devkit/managed/docs/templates/capability.md": {
+      "mode": 420,
+      "sha256": "5c151fd4fbf33e8936cd40c1b7c4d56898a6073f96f79faa6cbb002ef698fd44"
+    },
+    ".devkit/managed/docs/templates/decision.md": {
+      "mode": 420,
+      "sha256": "fe70dae0b67b2a92250ca181502dbce942f6664e5efecbac36ce37b5606fa59d"
+    },
+    ".devkit/managed/docs/templates/design.md": {
+      "mode": 420,
+      "sha256": "4545ca2cc049ef40f85828a08cabe84c15ad81ed98e645e3462ec0930d37ab18"
+    },
+    ".devkit/managed/docs/templates/domain.md": {
+      "mode": 420,
+      "sha256": "73a14d5042566ff58c64e9f39186273bfc01d4d5f9b67064e43a9695cb28490f"
+    },
+    ".devkit/managed/docs/templates/milestone.md": {
+      "mode": 420,
+      "sha256": "fd830a6efb14f0400cd5acc729cd0514ebcd8d90e28ad1b4d2091d9dc7f09bdd"
+    },
+    ".devkit/managed/docs/templates/operations.md": {
+      "mode": 420,
+      "sha256": "d160de0afd2b48332c2eb95d8d12186ccc3a15285e0cc14e733170d6f9cc8aad"
+    },
+    ".devkit/managed/docs/templates/reference.md": {
+      "mode": 420,
+      "sha256": "471aa562852ed93950d8d24c0fb616d49518beafa54a3f40ce82dcdd831870f0"
+    },
+    ".devkit/managed/docs/templates/usecase.md": {
+      "mode": 420,
+      "sha256": "fff762be5e438503db5142246dad352a149e8cad96957c31d430d7693891ae2f"
+    },
+    ".devkit/managed/docs/templates/ux.md": {
+      "mode": 420,
+      "sha256": "7a4575373b1f8a03106a6507433028d506597f84eca97fac5b433409a418a24c"
+    },
+    ".devkit/managed/essential/bundle.toml": {
+      "mode": 420,
+      "sha256": "708d13350e454ab2295a4e263d98f1ca1cd1b289f43f3a463f2d510d31141d8b"
+    },
+    ".devkit/managed/essential/orchestration.md": {
+      "mode": 420,
+      "sha256": "982b57188a5e6c356c7d7cc716dc7b62fdbf9a61dd60ca655b3d0da0504987dd"
+    },
+    ".devkit/managed/essential/subagents/implementer.md": {
+      "mode": 420,
+      "sha256": "e407bd7f057f33386f17ad7fe32dfc7063e5e0cbb0b88c115b8e939c714d4c81"
+    },
+    ".devkit/managed/essential/subagents/moonshot.md": {
+      "mode": 420,
+      "sha256": "aef30382b45c3d8820708881aa9553accd8b22857d9c3069897bf5752055e16d"
+    },
+    ".devkit/managed/essential/subagents/reviewer.md": {
+      "mode": 420,
+      "sha256": "3f221ddc2d8286d50611809241dceff66520b1e86bb18b763dc4778a05bb31b5"
+    },
+    ".devkit/managed/essential/subagents/role-worker.md": {
+      "mode": 420,
+      "sha256": "ec09ed2e9b55267c6c25225d8ae3e7a85644879298564debb5f68d641fd0faf7"
+    },
+    ".devkit/managed/essential/subagents/scout.md": {
+      "mode": 420,
+      "sha256": "1040ae7e2117f32460851dbc700cc0e0f3cd62e1705cde573f8e6f0c80bd99bd"
+    },
     ".devkit/managed/harness/AGENTS.md": {
       "mode": 420,
       "sha256": "5c06ba1f129c72fe030344e20d96538ea6528ee159b3562e9d7288b02ff125de"
@@ -1138,7 +1742,7 @@
       "sha256": "243c87bfe16ae05a6591637d18ac9c04e9cfe01aec82a1cf8e9d14b89bdea5bd"
     }
   },
-  "guidance_block": "af5525eda7b434026adc19853c164b02d8501cad2fad7ff422beeb3609984f12",
+  "guidance_block": "a2596bd2ef30c04b76182ec96f7c267f85512e823eee2b367c2c0d65d357c492",
   "packages": [
     {
       "bundle": "advisory",
@@ -1162,6 +1766,18 @@
       "bundle": "devkit",
       "bundle_version": "0.2.0",
       "package": "devkit-dist",
+      "package_version": "0.2.1"
+    },
+    {
+      "bundle": "docs",
+      "bundle_version": "0.2.0",
+      "package": "devkit-docs",
+      "package_version": "0.2.1"
+    },
+    {
+      "bundle": "essential",
+      "bundle_version": "0.2.1",
+      "package": "devkit-essential",
       "package_version": "0.2.1"
     },
     {
@@ -1191,6 +1807,12 @@
       ],
       "devkit": [
         "core"
+      ],
+      "docs": [
+        "core"
+      ],
+      "essential": [
+        "subagents"
       ],
       "harness": [
         "core"

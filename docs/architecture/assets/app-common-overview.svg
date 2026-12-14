@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 358" width="920" height="358" role="img" aria-labelledby="title desc">
+  <title id="title">How applications use app-common</title>
+  <desc id="desc">The consuming application selects runtime packages and supplies settings. Testing and development tools support the project separately.</desc>
+  <rect width="920" height="358" rx="16" fill="#f3f7fb"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <rect x="20" y="18" width="880" height="74" rx="10" fill="#142e48"/>
+    <text x="460" y="49" font-size="23" font-weight="bold" fill="white">Consuming application</text>
+    <text x="460" y="76" font-size="17" fill="#d1e8ff">Selects packages, supplies settings and connects services</text>
+    <path d="M460 92v36M128 128h664M128 128v22m664-22v22M349 128v22m222-22v22" fill="none" stroke="#147b72" stroke-width="2"/>
+    <path fill="#147b72" d="M121 145h14l-7 10zM342 145h14l-7 10zM564 145h14l-7 10zM785 145h14l-7 10z"/>
+    <rect x="352" y="112" width="216" height="29" rx="14" fill="#d5f2eb"/>
+    <text x="460" y="132" font-size="16" font-weight="bold" fill="#075f56">Composes at runtime</text>
+    <g fill="white" stroke="#8abebc" stroke-width="1.5">
+      <rect x="20" y="156" width="216" height="101" rx="9"/>
+      <rect x="242" y="156" width="214" height="101" rx="9"/>
+      <rect x="464" y="156" width="214" height="101" rx="9"/>
+      <rect x="684" y="156" width="216" height="101" rx="9"/>
+    </g>
+    <g font-size="20" font-weight="bold" fill="#116d64">
+      <text x="128" y="187">Foundation</text>
+      <text x="349" y="187">Adapters</text>
+      <text x="571" y="187">Prebuilt services</text>
+      <text x="792" y="187">Transport</text>
+    </g>
+    <g fill="#284562" font-size="17">
+      <text x="128" y="215">CRUD hooks</text><text x="128" y="238">Commands and scopes</text>
+      <text x="349" y="215">Storage and HTTP</text><text x="349" y="238">AI clients</text>
+      <text x="571" y="215">Auth and outbox</text><text x="571" y="238">Search</text>
+      <text x="792" y="215">MCP tools</text><text x="792" y="238">Access checks</text>
+    </g>
+    <rect x="20" y="276" width="880" height="63" rx="9" fill="#e2ebff"/>
+    <text x="128" y="314" font-size="18" font-weight="bold" fill="#244c98">Development</text>
+    <path d="M235 289v37" stroke="#91acde"/>
+    <text x="569" y="314" font-size="17" fill="#203f72">app-testing-base fixtures  ·  devkit app guides and rules  ·  ESLint config</text>
+  </g>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="552" viewBox="0 0 920 552" role="img" aria-labelledby="title desc">
+  <title id="title">CRUD and command call paths in app-layer-base</title>
+  <desc id="desc">ARCH-06-runtime-view. A router calls a use case that passes one session through the service to the repository. The application supplies a command scope and the handler uses its domain repositories. The use case owns the default CRUD transaction and the application factory completes the command transaction.</desc>
+  <rect width="920" height="552" rx="16" fill="#f3f7fb"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <rect x="20" y="18" width="880" height="52" rx="10" fill="#142e48"/>
+    <path d="M460 29v30" stroke="#70889e" stroke-width="1.5"/>
+    <g fill="#ffffff" font-weight="bold" font-size="23">
+      <text x="234" y="52">CRUD create</text>
+      <text x="686" y="52">Non-CRUD command</text>
+    </g>
+    <g fill="#ffffff" stroke-width="1.5">
+      <g stroke="#91acde">
+        <rect x="20" y="84" width="428" height="62" rx="9"/>
+        <rect x="20" y="192" width="428" height="62" rx="9"/>
+        <rect x="20" y="300" width="428" height="62" rx="9"/>
+        <rect x="20" y="408" width="428" height="62" rx="9"/>
+      </g>
+      <g stroke="#8abebc">
+        <rect x="472" y="84" width="428" height="62" rx="9"/>
+        <rect x="472" y="192" width="428" height="62" rx="9"/>
+        <rect x="472" y="300" width="428" height="62" rx="9"/>
+        <rect x="472" y="408" width="428" height="62" rx="9"/>
+      </g>
+    </g>
+    <g font-size="20" font-weight="bold" fill="#244c98">
+      <text x="234" y="109">Router</text>
+      <text x="234" y="217">Use case</text>
+      <text x="234" y="325">Service</text>
+      <text x="234" y="433">Repository</text>
+    </g>
+    <g font-size="20" font-weight="bold" fill="#116d64">
+      <text x="686" y="109">Application caller</text>
+      <text x="686" y="217">execute_command</text>
+      <text x="686" y="325">Command handler</text>
+      <text x="686" y="433">Domain repositories</text>
+    </g>
+    <g font-size="17" fill="#284562">
+      <text x="234" y="133">Maps the request to create input</text>
+      <text x="234" y="241">Opens AsyncTransaction by default</text>
+      <text x="234" y="349">Runs hooks around the repository call</text>
+      <text x="234" y="457">Flushes the row and returns the model</text>
+      <text x="686" y="133">Chooses the scope and write policy</text>
+      <text x="686" y="241">Checks input and enters the supplied scope</text>
+      <text x="686" y="349">Coordinates work through the context</text>
+      <text x="686" y="457">Share the resource from TransactionScope</text>
+    </g>
+    <g stroke-width="2.5" fill="none">
+      <path d="M74 147v35m0 73v35m0 73v35" stroke="#3864a8"/>
+      <path d="M526 147v35m0 73v35m0 73v35" stroke="#147b72"/>
+    </g>
+    <path d="M67 181h14l-7 10zM67 289h14l-7 10zM67 397h14l-7 10z" fill="#3864a8"/>
+    <path d="M519 181h14l-7 10zM519 289h14l-7 10zM519 397h14l-7 10z" fill="#147b72"/>
+    <g text-anchor="start" font-size="17" fill="#244c98">
+      <text x="94" y="175">Calls execute with the input</text>
+      <text x="94" y="283">Passes the session and input</text>
+      <text x="94" y="391">Sends the session and prepared fields</text>
+    </g>
+    <g text-anchor="start" font-size="17" fill="#075f56">
+      <text x="546" y="175">Supplies Command, input and scope</text>
+      <text x="546" y="283">Calls the handler with context and input</text>
+      <text x="546" y="391">Calls repositories through ctx.tx</text>
+    </g>
+    <rect x="20" y="484" width="428" height="50" rx="9" fill="#e2ebff"/>
+    <rect x="472" y="484" width="428" height="50" rx="9" fill="#d5f2eb"/>
+    <g font-size="17" font-weight="bold">
+      <text x="234" y="515" fill="#203f72">The session owner commits or rolls back</text>
+      <text x="686" y="515" fill="#075f56">The outer factory commits or rolls back</text>
+    </g>
+  </g>
+</svg>

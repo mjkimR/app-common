@@ -5,6 +5,11 @@ and frontend tooling. Python packages share a `uv` workspace; the frontend tooli
 its own npm lifecycle. app-common ships no UI component library: applications own their
 UI primitives (shadcn-svelte style copy-in) and follow the consumer UI guides.
 
+![Applications compose runtime packages separately from test and developer tooling.](docs/architecture/assets/app-common-overview.svg)
+
+Use the [documentation guide](docs/README.md) to find a package contract, trace a use case,
+or choose checks for a change.
+
 ## Packages
 
 Each package README covers its installation, public API, and usage.
@@ -117,40 +122,35 @@ The CRUD stack follows `Router → UseCase → Service → Repository`: usecases
 transactions, and services compose ordered hook objects. Non-CRUD applications can
 use typed commands and caller-owned transactions without adopting the CRUD stack.
 Each package owns its settings; the application composes the settings it needs.
-See [backend guides](tools/app-tools/src/app_tools/bundle/skills/app-common/references/backend/index.md).
+See the [architecture diagrams](docs/architecture/README.md) for package dependencies and transaction ownership.
+The [backend guides](tools/app-tools/src/app_tools/bundle/skills/app-common/references/backend/index.md) show how to wire these layers into an application.
 
 ## Development
 
-Install `just` with `scripts/install-just.sh` (macOS/Linux) or
-`scripts/install-just.bat` (Windows). [justfile](justfile) defines available commands
-and arguments; start with `just init` or `just init-dev` for optional dependencies. Both
-sync the whole workspace into the shared `.venv` (there is no per-package init: a partial
-sync would remove the other members and the bundles they ship) and run
-`devkit sync`, which generates the ignored local receipts and projected agent assets
-from the installed bundles; devkit supports macOS and Linux only. After editing a bundle
-source, run `just sync-agents` to redeploy it before running checks.
+Install `just` with `scripts/install-just.sh` (macOS/Linux) or `scripts/install-just.bat` (Windows).
+Devkit supports macOS and Linux. Run `just init` for the standard workspace.
+Use `just init-dev` if you need all optional dependencies.
+
+Both recipes sync the whole workspace into the shared `.venv`. A partial sync would remove
+other members and their bundles. The final `devkit sync` updates the tracked installation
+receipt and generates local agent assets.
+
+The root dev group installs `devkit-docs` at the same Git revision as the other devkit packages.
+Run `uv run devkit docs list` to browse the repository documents.
 
 ```bash
-just lint
+just lint            # Format and fix with Ruff, sync bundles and check rules
 just check
-just test            # SQLite; no Docker required
+just test            # SQLite, no Docker required
 ```
 
-`just test-pg` verifies PostgreSQL locking; `just test-docker` runs container-backed
-contracts. Both need Docker. `just init-api-codegen` installs the root npm lint tooling
-and the API codegen template's dependencies; `just test-eslint` then verifies the shared
-frontend preset and `just test-api-codegen` runs the template's lint, type check and
-generation/CLI tests.
-SQLite package suites run in separate processes, up to four at a time. Use
-`TEST_JOBS=1 just test` for serial execution; PostgreSQL, Docker, and coverage runs
-remain serial. All selected packages finish before a failing exit status is returned.
-The verification recipes run each tool through `devkit run`, which prints a bounded view
-and keeps the complete output in a log file. `just test <path>...` runs only the packages
-that contain the given paths. Contribution rules and test selection are in [AGENTS.md](AGENTS.md).
+Use `just lint-check` to check without applying fixes.
+See the [contribution rules](AGENTS.md#verification) for bundle, frontend and backend checks.
+Use the [verification guide](docs/development/verification.md) to select tests and confirm coverage.
 
 ## Migrating to devkit 0.2.0
 
-This revision pins devkit 0.2.0. The updated `devkit app update` moves Git subdirectories
+In devkit 0.2.0, package locations changed. `devkit app update` moves Git subdirectories
 along with revisions. Older app-tools versions only change revisions for extra devkit
 sources and override URLs. For that first upgrade, update their `subdirectory` values
 before locking. Use `packages/devkit-agt` for the harness, `libs/` for advisory, core
@@ -189,14 +189,10 @@ in-process API clients. `tests/e2e/` is reserved for actual process-level user
 journeys; currently no package has an e2e suite. Shared builders belong in local
 `tests/support/`; never import another package's tests or add workspace test paths.
 
-`just test-unit [module]` selects unit; `just test-integration [module]` selects
-local integration. `just test` retains all local tests. Empty tiers are reported
-explicitly per package. `TEST_TIER` cannot be combined with explicit paths.
-Run unit plus relevant integration while iterating, and all tests before completion.
-Docker and PostgreSQL remain separate backend dimensions: `just test-docker` and
-`just test-pg` retain their real service/locking coverage. A local integration pass
-does not substitute for those contracts. `TEST_TIER=integration just test-pg` is
-available when testing only PostgreSQL integration.
+Run `just test-unit [module]` or `just test-integration [module]` while iterating.
+Run `just test` for all local tests. SQLite suites run in separate processes, up to four at a time.
+For serial output, use `TEST_JOBS=1 just test`. PostgreSQL, Docker and coverage runs stay serial.
+All selected packages finish before the runner reports failure.
 
 The shared ESLint policy follows the same tiers: `npm run test:unit` checks option
 validation; `npm run test:integration` runs actual ESLint and Svelte/TypeScript

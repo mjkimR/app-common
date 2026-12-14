@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 708" width="920" height="708" role="img" aria-labelledby="title desc">
+  <title id="title">Direct Python dependencies within app-common</title>
+  <desc id="desc">Arrows point to required packages. Five packages depend on app-layer-base. Auth also needs HTTP and search needs vector storage. The three prebuilt packages use app-testing-base in development. The env-spec extra adds four dependencies to app-tools.</desc>
+  <rect width="920" height="708" rx="16" fill="#f3f7fb"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <rect x="18" y="18" width="884" height="54" rx="9" fill="#142e48" stroke="none" stroke-width="1.5"/>
+    <text x="42" y="52" font-size="23" fill="white" font-weight="bold" text-anchor="start">Workspace dependencies</text>
+    <text x="875" y="51" font-size="17" fill="#d1e8ff" text-anchor="end">Each arrow points to a required package</text>
+    <g id="runtime">
+      <rect x="18" y="84" width="884" height="290" rx="9" fill="white" stroke="none" stroke-width="1.5"/>
+      <text x="42" y="116" font-size="20" fill="#075f56" font-weight="bold" text-anchor="start">Runtime requirements</text>
+      <text x="878" y="115" font-size="16" fill="#284562" text-anchor="end">project.dependencies</text>
+      <rect x="44" y="134" width="224" height="42" rx="8" fill="#d5f2eb" stroke="none" stroke-width="1.5"/>
+      <text x="156" y="161" font-size="18" fill="#075f56" font-weight="bold">app-http-client</text>
+      <rect x="44" y="197" width="224" height="42" rx="8" fill="white" stroke="#8abebc" stroke-width="1.5"/>
+      <text x="156" y="224" font-size="18" fill="#075f56" font-weight="bold">app-prebuilt-auth</text>
+      <rect x="44" y="259" width="224" height="42" rx="8" fill="white" stroke="#8abebc" stroke-width="1.5"/>
+      <text x="156" y="286" font-size="18" fill="#075f56" font-weight="bold">app-prebuilt-search</text>
+      <rect x="44" y="322" width="224" height="42" rx="8" fill="#d5f2eb" stroke="none" stroke-width="1.5"/>
+      <text x="156" y="349" font-size="18" fill="#075f56" font-weight="bold">app-vector-store</text>
+      <rect x="355" y="195" width="210" height="108" rx="8" fill="#142e48" stroke="none" stroke-width="1.5"/>
+      <text x="460" y="255" font-size="21" fill="white" font-weight="bold">app-layer-base</text>
+      <rect x="652" y="148" width="224" height="42" rx="8" fill="white" stroke="#8abebc" stroke-width="1.5"/>
+      <text x="764" y="175" font-size="18" fill="#075f56" font-weight="bold">app-prebuilt-outbox</text>
+      <rect x="652" y="228" width="224" height="42" rx="8" fill="white" stroke="#8abebc" stroke-width="1.5"/>
+      <text x="764" y="255" font-size="18" fill="#075f56" font-weight="bold">app-ai-catalog</text>
+      <rect x="652" y="308" width="224" height="42" rx="8" fill="white" stroke="#8abebc" stroke-width="1.5"/>
+      <text x="764" y="335" font-size="18" fill="#075f56" font-weight="bold">app-testing-base</text>
+      <g><title>app-prebuilt-auth requires app-http-client</title><path d="M156 197V184" fill="none" stroke="#147b72" stroke-width="2.2"/><path d="M150 186h12l-6 -10z" fill="#147b72"/></g>
+      <g><title>app-prebuilt-search requires app-vector-store</title><path d="M156 301V314" fill="none" stroke="#147b72" stroke-width="2.2"/><path d="M150 312h12l-6 10z" fill="#147b72"/></g>
+      <g><title>app-prebuilt-auth requires app-layer-base</title><path d="M268 218H347" fill="none" stroke="#147b72" stroke-width="2.2"/><path d="M345 212v12l10 -6z" fill="#147b72"/></g>
+      <g><title>app-prebuilt-search requires app-layer-base</title><path d="M268 280H347" fill="none" stroke="#147b72" stroke-width="2.2"/><path d="M345 274v12l10 -6z" fill="#147b72"/></g>
+      <g><title>app-prebuilt-outbox requires app-layer-base</title><path d="M652 169H617Q607 169 607 179V209Q607 219 597 219H573" fill="none" stroke="#147b72" stroke-width="2.2"/><path d="M575 213v12l-10 -6z" fill="#147b72"/></g>
+      <g><title>app-ai-catalog requires app-layer-base</title><path d="M652 249H573" fill="none" stroke="#147b72" stroke-width="2.2"/><path d="M575 243v12l-10 -6z" fill="#147b72"/></g>
+      <g><title>app-testing-base requires app-layer-base</title><path d="M652 329H617Q607 329 607 319V289Q607 279 597 279H573" fill="none" stroke="#147b72" stroke-width="2.2"/><path d="M575 273v12l-10 -6z" fill="#147b72"/></g>
+    </g>
+    <g id="dev">
+      <rect x="18" y="386" width="436" height="248" rx="9" fill="#e2ebff" stroke="none" stroke-width="1.5"/>
+      <text x="38" y="417" font-size="20" fill="#244c98" font-weight="bold" text-anchor="start">Development group</text>
+      <text x="38" y="440" font-size="16" fill="#284562" text-anchor="start">dependency-groups.dev</text>
+      <rect x="35" y="460" width="194" height="40" rx="8" fill="white" stroke="#91acde" stroke-width="1.5"/>
+      <text x="132" y="486" font-size="17" fill="#244c98" font-weight="bold">app-prebuilt-auth</text>
+      <rect x="35" y="520" width="194" height="40" rx="8" fill="white" stroke="#91acde" stroke-width="1.5"/>
+      <text x="132" y="546" font-size="17" fill="#244c98" font-weight="bold">app-prebuilt-outbox</text>
+      <rect x="35" y="580" width="194" height="40" rx="8" fill="white" stroke="#91acde" stroke-width="1.5"/>
+      <text x="132" y="606" font-size="17" fill="#244c98" font-weight="bold">app-prebuilt-search</text>
+      <rect x="270" y="516" width="168" height="48" rx="8" fill="#244c98" stroke="none" stroke-width="1.5"/>
+      <text x="354" y="546" font-size="17" fill="white" font-weight="bold">app-testing-base</text>
+      <g><title>app-prebuilt-auth requires app-testing-base</title><path d="M229 480H241Q249 480 249 488V519Q249 527 257 527H262" fill="none" stroke="#244c98" stroke-width="2.2"/><path d="M260 522v10l10 -5z" fill="#244c98"/></g>
+      <g><title>app-prebuilt-outbox requires app-testing-base</title><path d="M229 540H262" fill="none" stroke="#244c98" stroke-width="2.2"/><path d="M260 535v10l10 -5z" fill="#244c98"/></g>
+      <g><title>app-prebuilt-search requires app-testing-base</title><path d="M229 600H241Q249 600 249 592V561Q249 553 257 553H262" fill="none" stroke="#244c98" stroke-width="2.2"/><path d="M260 548v10l10 -5z" fill="#244c98"/></g>
+    </g>
+    <g id="env-spec">
+      <rect x="466" y="386" width="436" height="248" rx="9" fill="#d5f2eb" stroke="none" stroke-width="1.5"/>
+      <text x="486" y="417" font-size="20" fill="#075f56" font-weight="bold" text-anchor="start">Optional extra</text>
+      <text x="486" y="440" font-size="16" fill="#284562" text-anchor="start">project.optional-dependencies.env-spec</text>
+      <rect x="482" y="502" width="154" height="76" rx="9" fill="#075f56" stroke="none" stroke-width="1.5"/>
+      <text x="559" y="533" font-size="18" fill="white" font-weight="bold">app-tools</text>
+      <text x="559" y="557" font-size="17" fill="#d5f2eb" font-weight="bold">[env-spec]</text>
+      <rect x="695" y="453" width="190" height="36" rx="8" fill="white" stroke="#8abebc" stroke-width="1.5"/>
+      <text x="790" y="477" font-size="17" fill="#075f56" font-weight="bold">app-layer-base</text>
+      <rect x="695" y="499" width="190" height="36" rx="8" fill="white" stroke="#8abebc" stroke-width="1.5"/>
+      <text x="790" y="523" font-size="17" fill="#075f56" font-weight="bold">app-file-storage</text>
+      <rect x="695" y="545" width="190" height="36" rx="8" fill="white" stroke="#8abebc" stroke-width="1.5"/>
+      <text x="790" y="569" font-size="17" fill="#075f56" font-weight="bold">app-prebuilt-auth</text>
+      <rect x="695" y="591" width="190" height="36" rx="8" fill="white" stroke="#8abebc" stroke-width="1.5"/>
+      <text x="790" y="615" font-size="17" fill="#075f56" font-weight="bold">app-vector-store</text>
+      <g><title>app-tools[env-spec] requires app-layer-base</title><path d="M636 516H648Q656 516 656 508V479Q656 471 664 471H687" fill="none" stroke="#147b72" stroke-width="2.2"/><path d="M685 466v10l10 -5z" fill="#147b72"/></g>
+      <g><title>app-tools[env-spec] requires app-file-storage</title><path d="M636 532H666Q673 532 673 525Q673 517 681 517H687" fill="none" stroke="#147b72" stroke-width="2.2"/><path d="M685 512v10l10 -5z" fill="#147b72"/></g>
+      <g><title>app-tools[env-spec] requires app-prebuilt-auth</title><path d="M636 548H666Q673 548 673 555Q673 563 681 563H687" fill="none" stroke="#147b72" stroke-width="2.2"/><path d="M685 558v10l10 -5z" fill="#147b72"/></g>
+      <g><title>app-tools[env-spec] requires app-vector-store</title><path d="M636 564H648Q656 564 656 572V601Q656 609 664 609H687" fill="none" stroke="#147b72" stroke-width="2.2"/><path d="M685 604v10l10 -5z" fill="#147b72"/></g>
+    </g>
+    <rect x="18" y="646" width="884" height="46" rx="9" fill="white" stroke="none" stroke-width="1.5"/>
+    <text x="38" y="675" font-size="17" fill="#142e48" font-weight="bold" text-anchor="start">No links to other members</text>
+    <text x="878" y="675" font-size="17" fill="#284562" text-anchor="end">app-document-store     ·     app-mcp     ·     app-common-dev</text>
+  </g>
+</svg>

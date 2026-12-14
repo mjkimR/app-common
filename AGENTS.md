@@ -82,7 +82,8 @@ UI labels, and the configured language of planning artifacts.
 <!-- DEVKIT:START -->
 ## devkit
 
-- Before using assets of `advisory`, `devkit`, `harness`, run `uv run devkit get-context <bundle>` once per agent context and again after context loss; other installed bundles need no load.
+- Before using assets of `advisory`, `devkit`, `docs`, `harness`, run `uv run devkit get-context <bundle>` once per agent context and again after context loss; other installed bundles need no load.
 - `devkit sync` manages this block: edit only outside its markers, and never edit `.devkit/managed/` or projected agent files; change the source bundle or use `devkit override`.
 - app-common packages: read the `app-common` skill before changing code that uses them; its architecture rules run in `devkit rules check`, and `devkit app guide list` lists the topics for this project.
+- Before document work, run `uv run devkit get-context docs`.
 <!-- DEVKIT:END -->
